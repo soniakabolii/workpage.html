@@ -1,0 +1,777 @@
+/************* Sonia Kaboli *************/
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: iransans;
+    src: url(../fonts/IRANSansWeb\(FaNum\).woff) ;
+    src: url(../fonts/IRANSansWeb\(FaNum\).woff2) ;
+    src: url(../fonts/IRANSansWeb\(FaNum\)_Black.woff) ;
+    src: url(../fonts/IRANSansWeb\(FaNum\)_Bold.woff) ;
+    src: url(../fonts/IRANSansWeb\(FaNum\)_Light.woff2) ;
+    src: url(../fonts/IRANSansWeb\(FaNum\)_Medium.woff) ;
+    
+}
+
+body{
+    font-family: 'iransans';
+}
+.container{
+    width: 100%;
+    height: auto;
+    background-color: white/*rgb(2, 1, 21)*/;
+    direction: rtl;
+}
+
+/*************************header*************************/
+.container header{
+    background-color: rgba(0, 0, 0, 0.647);
+    display: flex;
+    padding: 0 130px;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+}
+header img{
+    width: 185px;
+}
+header nav ul li{
+    display: inline-block;
+    padding: 14px;
+    color: white;
+}
+/*************************first vh in site*************************/
+ .description-part{
+    background-image: url("../img/background.jpg");
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.container .texts{
+    position: relative;
+    text-align: center;
+    top: 30%;
+    font-size: xx-large;
+}
+
+.container .texts .welcome{
+    color: white;
+    font-size: 60px;
+    font-weight: bolder;
+    line-height: 67px;
+    padding-bottom: 20px;
+}
+.introduction{
+    padding-bottom: 25px;
+    color: gray;
+    font-size: 20px;
+}
+.button-white{
+    width: 135px;
+    padding: 13px;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    font-family: 'iransans';
+    background-color: darkturquoise;
+    color: white;
+    border: none;
+    border-radius: 3px;
+}
+
+.button-blue{
+    width: 135px;
+    padding: 11px;
+    font-weight: bold;
+    font-size: 15px;
+    font-family: 'iransans';
+    background-color: transparent;
+    color: white;
+    border: 3px solid white;
+    border-radius: 3px;
+}
+/*************************introduction project*************************/
+.container .black-line{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 170px;
+    background-color: rgb(20,22, 25);
+    justify-content: center;
+}
+
+.container .black-line .last-projects{
+    color: white;
+    font-size: xx-large;
+}
+/****************************************************/
+.pics{
+    width: 98.89vw;
+    height: 110vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+.pics .pic{
+    width: 100%;
+    transition: all 1s ease-in-out;
+    overflow: hidden;
+}
+.pics .pic img{
+    transition: all 1s;
+}
+
+.pics .pic img:hover{
+    transform: scale(110%);
+}
+
+/*****************************************/
+
+.container .about{
+    width: 100%;
+    height: 100vh;
+    background-color:  rgb(14, 15, 17);
+    color: white;
+    position: relative;
+    display: flex;
+}
+.about img{
+    width: 180px;
+    border-radius: 100px;
+    margin: 0;
+    position: absolute;
+    top: 28%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%)
+}
+.about h3{
+    font-size: xx-large;
+    font-weight: lighter;
+    position: absolute;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%)
+}
+.about .lorem{
+    text-align: center;
+    font-size: small;
+    width: 750px;
+    position: absolute;
+    margin: 0;
+    top: 67%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%)
+}
+
+.about .line{
+    color: aqua;
+    position: absolute;
+    margin: 0;
+    top: 58%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%)
+}
+.about .ditails{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 500px;
+    padding-top: 620px;
+}
+.about .ditails .detail{
+    width: 108px;
+    margin: 35px;
+    font-size: x-large;
+    font-weight: bold;
+    text-align: center;
+}
+.detail-text{
+    font-weight: lighter;
+    font-size: smaller;
+}
+/****************************************************/
+
+.container .my-customers{
+    width: 100%;
+    height: 82vh;
+    background-image: url(../img/desat-gb_macbook.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    color: white;
+    text-align: center;
+    /* position: relative; */
+}
+
+.my-customers .texts{
+    width: 1050px;
+    display: inline-block;
+    top: 120px;
+}
+
+.my-customers .texts >h3{
+    font-size: 30px;
+    font-weight: lighter;
+    padding-bottom: 30px;
+}
+.my-customers .texts >p{
+    font-size: 17px;
+    padding-bottom: 25px;
+}
+.texts .person{
+    align-items: center;
+    display: flex;
+    align-items: center;
+    display: inline-block;
+}
+
+.texts .person img{
+    width: 80px;
+    border-radius: 50%;
+    padding-bottom: 10px;
+}
+.person .flname{
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 0.5px;
+    flex-direction: column;
+    font-family: 'iransans';
+}
+.person .work{
+    font-size: small;
+    display: inline;
+    font-family: 'iransans';
+}
+.work .google{
+    display: inline;
+    color: aqua;
+    font-family: 'iransans';
+}
+.foot-pics img{
+    width: 280px;
+}
+.my-customers .foot-pics{
+    /* position: absolute;
+    bottom: 70px;
+    right: 210px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 40px;
+    padding-top:100px ;
+}
+
+
+
+/********************************************************/
+
+.container .jobs{
+    width: 100%;
+    height: 88vh;
+    background-color: rgb(20,22, 25);
+    color: white;
+    padding:0 100px 0 100px;
+}
+
+.jobs >h3{
+    font-weight: normal;
+    font-size: 30px;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 35px;
+}
+.jobs span{
+    height: 1px;
+    width: 10px;
+    color: aqua;
+    padding-right:47% ;
+}
+
+
+.servises .job{
+    padding: 30px;
+    display: flex;
+    color: white;
+}
+.job i{
+    font-size: 35px;
+    border: 1px solid  rgb(70, 77, 88);
+    border-radius: 50px;
+    padding: 13px 10px 10px 10px;
+    height: 65px;
+    width: 70px;
+    margin-left: 10px;
+}
+
+.job strong{
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.job> p{
+    font-size: xx-small;
+}
+
+.jobs .servises{
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
+
+/*************** form **************/
+
+.container .information{
+    width: 100%;
+    height: 100vh;
+    background-color: #000000;
+    background-image: url(https://khatamwp.com/enfold-demos/op/wp-content/themes/enfold/images/background-images/dots-for-dark-background.png);
+    padding: 0 200px;
+}
+.information> h3{
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    padding-top: 8.5rem;
+    padding-bottom: 6rem;
+}
+.information form{
+
+    padding-right: 15rem;
+}
+
+form .firstname , .email {
+    /* width: 38%; */
+    width: 20rem;
+    height: 35px;
+    background-color: inherit;
+    border: 2px solid white;
+    color: white;
+    padding: 10px;
+}
+
+.name-email{
+    padding-bottom: 15px;
+}
+.information form .message{
+    width: 40rem;
+    height: 8rem;
+    background-color: inherit;
+    color: white;
+    border: 2px solid white;
+    padding: 10px;
+}
+.information .send-btn{
+    color: white;
+    background-color: inherit;
+    border: 2px solid white;
+    width: 150px;
+    padding: 16px;
+}
+
+/***********last page***********/
+
+.container .social-media{
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(20,22, 25);
+}
+.container  .social-media >h3{
+    color: white;
+    font-size: xx-large;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.container  .social-media .logos{
+    color: white;
+    font-size: xxx-large;
+    text-align: center;
+    pointer-events: painted;
+}
+
+.container  .social-media .logos i{
+    margin: 55px 80px;
+    border: 3px solid white;
+    border-radius: 50px;
+    padding: 30px;
+    color: white;
+}
+.fa-instagram{
+    width: 110px;
+}
+.fa-facebook{
+    width: 110px;
+}
+
+/*************footer*************/
+
+footer {
+    height: 30vh;
+    width: 100%;
+    background-color: rgb(11, 13, 14);
+}
+footer .lin{
+    width: 100%;
+    background-color: rgba(240, 248, 255, 0.403);
+    height: 1px;
+}
+footer p{
+    color: rgb(154, 154, 154);
+    
+}
+footer span{
+    color: white;
+}
+footer .info{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding:40px 100px 0px 0;
+}
+
+/*************responsive************/
+
+.soniakaboli {
+    height: 10vh;
+    background-color: #000000;
+    color: white;
+    text-align: center;
+}
+.soniakaboli> p{
+    padding: 20px;
+}
+
+.soniakaboli .white-line{
+    width: 100%;
+    background-color: rgba(240, 248, 255, 0.403);
+    height: 1px;
+}
+
+/*************responsive************/
+
+@media screen and (max-width: 768px) {
+
+    .container header{
+        position: static;
+        height: 77px;
+        padding: 20px;
+        background-color: #000000;
+    }
+
+    .container header img{
+        padding-right: 25px;
+        width: 13rem;
+    }
+
+    .container header nav ul li{
+        font-size: small;
+    }
+
+    /* first vh in site */
+
+    .container .description-part{
+        padding: 40px;
+    } 
+    .container .texts .welcome{
+        color: white;
+        font-size: 30px;
+        font-weight: bold;
+        line-height: 37px;
+        padding-bottom: 20px;
+    }
+
+    .texts .introduction{
+        font-size: 15px;
+    }
+    /* introduction project */
+
+    .container .black-line .last-projects{
+        font-size: x-large;
+    }
+
+    /* pics */
+
+    .pics{
+        width: 100%;
+        height: 170vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+        grid-template-rows: 1fr 1fr 1fr;
+    }
+    /* about you */
+
+    .container .about{
+        width: 100%;
+        height: 180vh;
+        padding: 30px;
+    }
+    .about img{
+        top: 20%;
+    }
+    .about >h3{
+        font-size: x-large;
+        top: 35%;
+    }
+    .about > .line{
+        top: 43%;
+    }
+    .about .lorem{
+        top: 53%;
+        width: 555px;
+    }
+    .about .ditails{
+        margin-right: 35%;
+        display: block;
+        padding: 10px;
+        padding-top: 580px;
+    }
+    .about .ditails .detail{
+        font-size: x-large;
+        font-weight: bold;
+    }
+
+    .about .detail > p{
+        font-size: xx-large;
+    }
+    .about .ditails .detail > pre{
+        color: aquamarine;
+        font-size: small;
+    }
+
+    /* about customers */
+
+    .container .my-customers{
+        width: 100%;
+        height: 150vh;
+        background-image: url("../img/desat-gb_macbook.jpg");
+        background-size: 2300px;
+        background-repeat: no-repeat;
+        padding:0 50px;
+    }
+
+    .container .my-customers .texts > h3{
+        font-size: 25px;
+        text-align: center;
+        align-items: center;
+        padding-left: 37%;
+    }
+
+    .container .my-customers .texts > p{
+        width: 550px;
+        font-size: small;
+        padding-right: 125px;
+        padding-bottom: 50px;
+    }
+
+    .person{
+        padding-left: 38%;        
+    }
+    .my-customers .foot-pics{
+        padding: 180px 50px ;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+    }
+
+    .my-customers .foot-pics img{
+        width: 250px;
+    }
+
+    /* what we do */
+
+    .container .jobs >h3{
+        font-size: x-large;
+    }
+
+    .container .jobs{
+        width: 100%;
+        height: 200vh;
+    }
+
+    .jobs .servises{
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: auto;
+    gap: 10px;
+    padding: 20px 40px;
+    }
+
+    .jobs .job .job-serv > p{
+        font-size: small;
+        font-weight: lighter;
+    }
+    
+    /* form */
+    .container .information{
+        height: 145vh;
+        padding: 0;
+    }
+
+    .information > h3{
+        font-size: large;
+    }
+    .information form{
+        padding: 4rem;
+    }
+
+    .name-email{
+        text-align: center;
+    }
+    .name-email .firstname{
+        width: 45%;
+    }
+    .name-email .email{
+        width: 45%;
+    }
+    
+    /* last page */
+
+    .container .social-media{
+        height: 120vh;
+        width: 100%;
+    }
+
+    .container .social-media .social-h3{
+        font-size: large;
+        font-weight: lighter;
+    }
+    .container .logos{
+        padding:0 100px;
+    }
+    .container  .social-media .logos i{
+        margin: 20px 80px;
+    }
+
+    /* footer */
+
+    footer{
+        height: 150vh;
+    }
+    footer .info{
+        grid-template-columns: auto;
+        padding: 70px 60px;
+    }
+
+    footer .info .foot-info{
+        font-size: small;
+        padding-bottom: 65px;
+    }
+}
+
+@media screen and (max-width: 480px){
+    .container header  li {
+        display: none;
+    }
+
+    .container{
+        width: 100vw;
+        overflow: hidden;
+    }
+    /*  */
+    .container .pics{
+        height: auto;
+        grid-template-columns: auto;
+    }
+    /*  */
+
+    .container .about > h3{
+        font-size: large;
+    }
+    
+    .about .lorem{
+        padding: 70px;
+    }
+
+    .about .ditails{
+        padding: 450px 135px;
+        margin: 0;
+    }
+    .about .ditails .detail{
+        margin: 15px;
+    }
+
+    /*  */
+
+    .container .my-customers{
+        height: 190vh;
+        overflow: hidden;
+    }
+
+    .container .my-customers .texts > h3{
+        padding-left: 61.5%;
+    }
+
+    .container .my-customers .texts > p{
+        width: 450px;
+        padding-right: 0px;
+        padding-left: 65px;
+    }
+
+    .container .my-customers .person{
+        padding-left: 650px;
+    }
+    
+    .container .my-customers .foot-pics img{
+        width: 150px;
+    }
+
+    /*  */
+    .container .jobs{
+        padding-right: 0;
+        height: auto;
+    }
+
+    .container .jobs > h3{
+        font-size: medium;
+        padding-right: 120px;
+    }
+    .jobs .servises{
+        padding: 0;
+        width: 500px;
+    }
+
+    /*  */
+
+    .container form .firstname{
+        width: 49%;
+    }
+
+    .container form .email{
+        width: 49%;
+    }
+
+    .container form .message{
+        width: 100%;
+    }
+
+    /*  */
+
+    .container .social-media{
+        height: auto;
+    }
+
+    .container footer{
+        height: auto;
+    }
+
+    /*  */
+
+    .container .soniakaboli{
+        height: auto;
+    }
+    
+}
